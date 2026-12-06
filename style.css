@@ -16,13 +16,13 @@ html {
     scroll-padding-top: 56px;
 }
 body {
-    color:#dcdcdc;
-    font-family:JetBrains Mono;
-	font-weight: 400;
-    font-size: 16px;
-	overflow-x: hidden;
-    position: relative;
-	background-color: #0c0e0d;
+     color:#dcdcdc;
+     font-family:JetBrains Mono;
+	   font-weight: 400;
+     font-size: 16px;
+	   overflow-x: hidden;
+     position: relative;
+	   background-color: #0c0e0d;
 }
 h1, h2, h3, h4, h5, h6 {
 	margin: 0;
@@ -43,7 +43,7 @@ a:hover {
 img {
 	width: 100%;
 	height: auto;
-    border-radius:8px;
+  border-radius:8px;
 }
 button {
 	border: 0;
@@ -69,18 +69,11 @@ nav.navbar.scrolled {
   --accent: #e971df;
   --text: #f2f5f3;
   --muted: #9aa39e;
-  margin-bottom: 112px;
   
-}
-.banner {
-  display: grid;
-  grid-template-columns: 1.25fr 0.75fr;
-  gap: 48px;
-  align-items: center;
-  max-width: 1160px;
-  margin: 0 auto;
- 
-  
+  background: var(--bg);
+  color: var(--text);
+  padding: 140px 0px 88px;
+
 }
 
 
@@ -250,14 +243,13 @@ nav.navbar .navbar-toggler[aria-expanded="true"] .navbar-toggler-icon {
 
 .banner h2 {
   margin: 0 0 24px;
-  line-height: 1.2;
   letter-spacing: 0.03em;
 }
 .banner p {
   margin: 0 0 16px;
   max-width: 560px;
   font-size: 16px;
-  font-family: Work Sans;
+  font-family: 'Work Sans', sans-serif;
   line-height: 1.65;
   color: var(--muted);
 }  
@@ -267,23 +259,34 @@ nav.navbar .navbar-toggler[aria-expanded="true"] .navbar-toggler-icon {
   font-weight: 600;
 }
 
+.banner .banner-media{
+  display:flex;
+  justify-content: flex-end;
+}
 .banner img {
-    margin-left:360px ;
+   display: block;
+   width: 100%;
+   max-width: 280px;
+   aspect-ratio: 3 / 4;
+   object-fit: cover;
+   object-position: center top;
+   border-radius: 16px;
+   margin-left:auto;
+
 }
 @media (max-width: 860px) {
   .banner {
-    grid-template-columns: 1fr;
-    gap: 32px;
-    padding: 36px 24px;
+    padding: 110px,0,48px;
   }
-
+ .banner .banner-media{
+  justify-content:center;
+ }
+ 
   .banner img {
-    margin: 0 auto;
     max-width: 280px;
+    margin: 0 auto;
   }
 }
-
-
 
 
 .banner button {
@@ -330,7 +333,7 @@ nav.navbar .navbar-toggler[aria-expanded="true"] .navbar-toggler-icon {
   --muted: #9aa39e;
   --border: rgba(0, 255, 234, 0.1);
 
-  max-width: 960px;
+  max-width: 1160px;
   margin: 0 auto;
   padding: 48px 24px;
   background: var(--bg);
@@ -339,34 +342,35 @@ nav.navbar .navbar-toggler[aria-expanded="true"] .navbar-toggler-icon {
 
 .missions-head {
   margin-bottom: 16px;
-  padding-left: 16px;
+  padding-left: 24px;
   border-left: 2px solid #e971df;
 }
 
 .missions-head span {
   display: block;
-  font-size:32px;
+  font-size:48px;
   color: #e971df;
   margin-bottom: 4px;
 }
 
 .missions-head h2 {
   margin: 0;
-  font-size: 20px;
+  font-size: 24px;
   font-weight: 500;
   letter-spacing: 0.06em;
 }
 
+
 .missions-list {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(3, minmax(0,1fr));
   gap: 16px;
 }
 
 .mission-item {
   display: flex;
   flex-direction: column;
-  padding: 24px;
+  padding:24px;
   background: var(--surface);
   border: 1px solid var(--border);
   clip-path: polygon(0 0, calc(100% - 14px) 0, 100% 14px, 100% 100%, 0 100%);
@@ -412,13 +416,12 @@ nav.navbar .navbar-toggler[aria-expanded="true"] .navbar-toggler-icon {
   padding: 14px;
   text-align: center;
   text-decoration: none;
-  font-family: JetBrains Mono;
   font-size: 14px;
   font-weight: 700;
   letter-spacing: 0.08em;
   color: #0c0e0d;
   background: #f5c8f1;
-  transition:background-color 0.2s ease, trasnform 0.2s ease, filter 0.2s ease;
+ transform:background-color 0.2s ease, trasnform 0.2s ease, filter 0.2s ease;
   clip-path: polygon(8px 0, 100% 0, 100% calc(100% - 8px), calc(100% - 8px) 100%, 0 100%, 0 8px);
 }
 
@@ -445,7 +448,7 @@ nav.navbar .navbar-toggler[aria-expanded="true"] .navbar-toggler-icon {
 /************ all Projects Css ************/
 .project {  
   background-color: #0c0e0d;
-  max-width: 960px;
+  max-width: 1160px;
   margin: 0 auto;
   padding: 48px 24px;
    
@@ -456,7 +459,7 @@ nav.navbar .navbar-toggler[aria-expanded="true"] .navbar-toggler-icon {
     margin-bottom: 32px;
     color:#e971df;
     font-size: 48px;
-	  font-weight: 700;
+	font-weight: 700;
     text-align: center;
     
 }
@@ -464,7 +467,8 @@ nav.navbar .navbar-toggler[aria-expanded="true"] .navbar-toggler-icon {
     margin-bottom:24px;
     color:#f2f2f2;
     font-size: 16px;
-	  font-weight: 500;
+    font-family:Helvetica;
+	font-weight: 500;
     text-align: center;
     
 }
@@ -540,7 +544,7 @@ nav.navbar .navbar-toggler[aria-expanded="true"] .navbar-toggler-icon {
   grid-template-columns: 1fr 1fr;
   gap: 24px;
   align-items: center;
-  max-width: 920px;
+  max-width: 1160px;
   margin: 0 auto;
   padding: 32px;
   background: radial-gradient(circle at 75% 45%,rgba(0, 255, 234, 0.1), transparent 55%), var(--bg);
