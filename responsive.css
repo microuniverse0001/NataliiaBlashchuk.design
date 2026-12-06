@@ -22,10 +22,7 @@
      .banner {
         padding: 200px 0 64px 0;
     }
-    .banner img{
-        width: 60%;
-        margin-left: 152px;
-    }
+   
  
     .banner p, .skill p, .project p {
         font-size: 16px;
@@ -55,23 +52,6 @@
         font-size: 14px;
     }
    
-    .contact form input, .contact form textarea {
-        border-radius: 14px;
-        padding: 16px 24px;
-        font-size: 15px;
-    }
-    .contact form input::placeholder, .contact form textarea::placeholder {
-        font-size: 14px;
-    }
-    .contact form button {
-        padding: 16px 40px;
-        font-size: 15px;
-        margin-top: 16px;
-    }
-    .contact img {
-        width: 100%; 
-      
-    }
 
     .footer p {
         font-size: 14px;
@@ -104,10 +84,7 @@
     .skill p, .project p {
         font-size: 14px;
     }
-   .contact img {
-        width: 100%;
-        padding-bottom: 24px;
-    }
+
     .banner button {
         margin-top: 42px;
     }
@@ -203,8 +180,6 @@ nav.navbar.scrolled {
         margin-top: 35px;
     }
   
- 
- 
     .project {
         margin-top:16px;
     }
@@ -237,12 +212,6 @@ nav.navbar.scrolled {
  .footer .social-icon a img {
         margin: 0;
     }
- 
-
-
-
-
-
 
 @media (max-width:991px) {
     .project .nav.nav-pills {
@@ -261,12 +230,7 @@ nav.navbar.scrolled {
     }
 
     
-.values-grid {
-  display: grid;
-  grid-template-columns: repeat( 1fr);
-  gap: 24px;
-}
-  
+
     .project h5 {
     margin-bottom:16px;
     font-size: 20px;
@@ -275,15 +239,7 @@ nav.navbar.scrolled {
      .books-slider {
         width: 100%;
     }
-    .contact {
-        margin-top: 24px;
-         width: 100%;
-         
-    }
-  .contact img {
-        width: 60%;
-    }
-    
+
    
     .project h1 {
     font-size: 32px;
@@ -314,19 +270,6 @@ nav.navbar.scrolled {
  .footer .social-icon a img {
         margin: 0;
     }
-
-
-
-    @media (max-width: 768px) {
-  .values-grid {
-    grid-template-columns: 1fr;
-    gap: 32px;
-  }
-
-  .values-headline {
-    font-size: 24px;
-  }
-}
 
 @media (max-width:767px) {
     div#navbarNav {
@@ -378,10 +321,6 @@ nav.navbar.scrolled {
 font-size: 32px;
 
 }
-
-
-  
-
 .values.block{
     margin-left: 16px;
 }
@@ -410,17 +349,7 @@ font-size: 32px;
         font-size: 32px;
     }
     
-.values-prop h1 {
-    margin-top: 32px;
-    font-size: 32px;
-    font-family: Orbitron;
-	font-weight: 700;
-    text-align: center; 
-    
-} 
-.values-subtitle {
-  padding-bottom: 24px;
-}
+
 
  
     .newsletter-bx h3 {
