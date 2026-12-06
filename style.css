@@ -17,7 +17,7 @@ html {
 }
 body {
      color:#dcdcdc;
-     font-family:JetBrains Mono;
+     font-family:'JetBrains' monospace;
 	   font-weight: 400;
      font-size: 16px;
 	   overflow-x: hidden;
@@ -247,17 +247,13 @@ nav.navbar .navbar-toggler[aria-expanded="true"] .navbar-toggler-icon {
 }
 .banner p {
   margin: 0 0 16px;
-  max-width: 560px;
-  font-size: 16px;
-  font-family: 'Work Sans', sans-serif;
+  max-width: 480px;
+  font-family: 'Work Sans' sans-serif;
+  font-size: 20px;
   line-height: 1.65;
   color: var(--muted);
 }  
-.banner p strong,
-.banner p b {
-  color: var(--text);
-  font-weight: 600;
-}
+
 
 .banner .banner-media{
   display:flex;
@@ -271,6 +267,7 @@ nav.navbar .navbar-toggler[aria-expanded="true"] .navbar-toggler-icon {
    object-fit: cover;
    object-position: center top;
    border-radius: 16px;
+   margin-right: 112px;
    margin-left:auto;
 
 }
@@ -335,13 +332,13 @@ nav.navbar .navbar-toggler[aria-expanded="true"] .navbar-toggler-icon {
 
   max-width: 1160px;
   margin: 0 auto;
-  padding: 48px 24px;
+  padding: 48px 32px;
   background: var(--bg);
   color: var(--text);
 }
 
 .missions-head {
-  margin-bottom: 16px;
+  margin-bottom: 24px;
   padding-left: 24px;
   border-left: 2px solid #e971df;
 }
@@ -396,7 +393,7 @@ nav.navbar .navbar-toggler[aria-expanded="true"] .navbar-toggler-icon {
 
 .mission-item p {
   margin: 0 0 16px;
-  font-family: Work Sans;
+  font-family: 'Work Sans' sans-serif;
   font-size: 16px;
   line-height: 1.55;
   color: var(--muted);
@@ -459,7 +456,7 @@ nav.navbar .navbar-toggler[aria-expanded="true"] .navbar-toggler-icon {
     margin-bottom: 32px;
     color:#e971df;
     font-size: 48px;
-	font-weight: 700;
+	  font-weight: 700;
     text-align: center;
     
 }
@@ -467,8 +464,7 @@ nav.navbar .navbar-toggler[aria-expanded="true"] .navbar-toggler-icon {
     margin-bottom:24px;
     color:#f2f2f2;
     font-size: 16px;
-    font-family:Helvetica;
-	font-weight: 500;
+	  font-weight: 500;
     text-align: center;
     
 }
@@ -549,7 +545,6 @@ nav.navbar .navbar-toggler[aria-expanded="true"] .navbar-toggler-icon {
   padding: 32px;
   background: radial-gradient(circle at 75% 45%,rgba(0, 255, 234, 0.1), transparent 55%), var(--bg);
   color: var(--text);
-  font-family: 'JetBrains Mono', monospace;
 }
 
 .cyber-hud {
@@ -578,7 +573,7 @@ nav.navbar .navbar-toggler[aria-expanded="true"] .navbar-toggler-icon {
 
 .hud-title {
   text-align: center;
-  font-size: 24px;
+  font-size: 48px;
   letter-spacing: 0.08em;
 }
 
@@ -602,7 +597,7 @@ nav.navbar .navbar-toggler[aria-expanded="true"] .navbar-toggler-icon {
 .hud-group p {
   margin: 0;
   font-size: 16px;
-  font-family: Work Sans;
+  font-family: 'Work Sans' sans-serif;
   line-height: 1.6;
   color: var(--muted);
 }
