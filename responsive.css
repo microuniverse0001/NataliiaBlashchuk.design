@@ -25,7 +25,6 @@
     }
     .banner button {
         font-size: 16px;
-        margin-top: 32px;
 
     }
     .banner button i {
@@ -273,27 +272,29 @@ nav.navbar.scrolled {
     nav.navbar a.navbar-brand {
         width: 12%;
     }
-    .banner {
-        background-position: center;
-        padding: 32px 0 32px 0;
-    }
-
+   @media (max-width: 860px) {
+  .banner {
+    padding: 60px 0 32px;
+  }
+ .banner .banner-media{
+  justify-content:center;
+ }
+ 
+  .banner img {
+    max-width: 280px;
+    margin: 0 auto;
+  }
+}
     .hud-title {
     font-size: 32px;
     }
     
-    .banner img{
-        width: 50%;
-        margin-left: 16px;
-       
-       
-    }
 
     .banner h2 {
         font-size: 24px;
         max-width: 400px;
         margin-left: 16px;
-        margin-top: 24px;
+        margin-top: 56px;
              
     }
     
@@ -309,6 +310,7 @@ nav.navbar.scrolled {
     .banner button {
         margin-left: 16px;
     }
+
    .proj-recent {
  margin-top:32px;
 
@@ -317,8 +319,16 @@ nav.navbar.scrolled {
 font-size: 32px;
 
 }
+
 .missions-head span {
   font-size:32px;
+}
+
+.missions-section {
+
+  padding: 32px 32px;
+  background: var(--bg);
+  color: var(--text);
 }
 
 .missions-head h2 {
@@ -335,18 +345,21 @@ font-size: 32px;
 
     .banner button {
         margin-top: 24px;
-        margin-bottom: 48px;
     }
     
+    .project {  
+  padding: 32px 24px;
+   
+}
     .project h1{
-        margin-top: 32px;
+        margin-top: 24px;
     } 
     .contact h1{
         font-size: 32px;
     }
     
 .cyber-roster {
-    padding-top: 24px;
+    padding-top: 16px;
 }
 
 
